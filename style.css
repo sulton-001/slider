@@ -1,0 +1,26 @@
+a {
+    color: #fff;
+    background-color: black;
+    padding: 10px;
+}
+
+.wrapper{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+.sliderImg{
+    width: 1140px;
+    display: flex;
+    flex-direction: column;
+}
+
+img:first-of-type{
+    display: block;
+}
+img{
+    display: none;
+    height: 500px;
+}
